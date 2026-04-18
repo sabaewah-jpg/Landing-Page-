@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Landing Page</title>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(120deg, #4f46e5, #06b6d4);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: white;
+      color: #4f46e5;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #f1f1f1;
+    }
+
+    /* FEATURES */
+    .features {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .feature-boxes {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      width: 250px;
+      padding: 20px;
+      border-radius: 10px;
+      background: #f9f9f9;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .feature-boxes {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style></head><body>  <!-- HERO -->  <section class="hero">
+    <h1>Welcome to My Website</h1>
+    <p>Build something amazing with this simple landing page template. Clean, fast, and mobile-friendly.</p>
+    <button class="btn">Get Started</button>
+  </section>  <!-- FEATURES -->  <section class="features">
+    <h2>Features</h2>
+    <div class="feature-boxes">
+      <div class="box">
+        <h3>Fast</h3>
+        <p>Lightweight and optimized for speed.</p>
+      </div><div class="box">
+    <h3>Responsive</h3>
+    <p>Works perfectly on all devices.</p>
+  </div>
+
+  <div class="box">
+    <h3>Simple</h3>
+    <p>Easy to edit and customize.</p>
+  </div>
+</div>
+
+  </section>  <!-- FOOTER -->  <footer>
+    <p>© 2026 My Landing Page. All rights reserved.</p>
+  </footer></body>
+</html>
